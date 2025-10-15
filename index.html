@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+    <link rel="manifest" href="/site.webmanifest">  
+    <link rel="stylesheet" href="/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.0/css/all.min.css"
+    integrity="sha512-xh6O/CkQoPOWDdYTDqeRdPCVd1SpvCA9XXcUnZS2FmJNp1coAFzvtCN9BmamE+4aHK8yyUHUSCcJHgXloTyT2A==" 
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>TALAB</title>
+</head>
+<body>
+    <div class="header">
+        <img src="" alt="">
+    </div>
+    <div class="main">
+
+        <div id="test">
+
+        </div>
+        <div class="container" id="container">
+            <!-- //Menu goes here  -->
+        </div>
+        <div id="orders-container" class="hidden">
+            <div  class="orders-container ">
+                <div id="orders-box">
+                    <!-- //Orders go here -->
+                </div>
+                
+                <div>
+                    <hr>
+                    <div id="total-box"><p>Total price:</p><p id="total"><!-- Total goes here --></p></div>
+                    <button id="complete">Complete order</button>
+                </div>
+            </div>
+        </div>
+        <!-- Modal -->
+        <div class="modal hidden " id="modal">
+            <div class="modal-content">
+                <div id="close-btn">&times;</div>
+                <form action="" id="modal-form">
+
+                    <input area-label="name" name='fullName'type="text" 
+                        placeholder="Enter your name" 
+                        pattern="^[a-zA-Z ]*$" 
+                        title="Letters only." 
+                        required
+                        >
+
+                    <input area-label="card-number" name="cardNumber" type="text" 
+                        title="(Numbers only)."
+                        placeholder="Enter Card Number" 
+                        maxlength="16" 
+                        pattern="[0-9]+" 
+                        required
+                        >
+
+                    <input type="text" area-label="CVV" name="CVV"  
+                        placeholder="Enter CVV" 
+                        title="(Numbers only)."
+                        maxlength="3" 
+                        pattern="[0-9]+" 
+                        required
+                        >
+                    <button type="submit">Pay</button>
+                </form>
+            </div>
+        </div>
+
+        <div id="order-complete" class="hidden">
+            <!-- Thanks goes here  Thanks, James! Your order is on its way! -->
+        </div>
+
+        <div id="rating-container" class="rating-container hidden">
+            <i class="fa fa-star" data-rating="1"></i>
+            <i class="fa fa-star" data-rating="2"></i>
+            <i class="fa fa-star" data-rating="3"></i>
+            <i class="fa fa-star" data-rating="4"></i>
+            <i class="fa fa-star" data-rating="5"></i>
+        </div>
+ 
+    </div>
+    
+    <script src="script.js" type="module"></script>
+</body>
+</html>
